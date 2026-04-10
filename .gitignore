@@ -1,0 +1,14 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local Data & Results (Quants don't push CSVs to GitHub)
+data/*.csv
+results/
+*.log
+
+# Environment/IDE
+.env
+venv/
+.vscode/
+.DS_Store
